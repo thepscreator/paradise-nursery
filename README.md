@@ -36,12 +36,12 @@ cd paradise-nursery
 
 2. Install dependencies:
 ```bash
-npm install
+pnpm install
 ```
 
 3. Start the development server:
 ```bash
-npm run dev
+pnpm dev
 ```
 
 4. Open your browser and navigate to `http://localhost:5173`
@@ -50,12 +50,12 @@ npm run dev
 
 Build the project for production:
 ```bash
-npm run build
+pnpm build
 ```
 
 Deploy to GitHub Pages:
 ```bash
-npm run deploy
+pnpm run deploy
 ```
 
 ## 📁 Project Structure
@@ -111,11 +111,11 @@ The application is fully responsive and provides an optimal experience across de
 
 ### Available Scripts
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-- `npm run deploy` - Deploy to GitHub Pages
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm preview` - Preview production build
+- `pnpm lint` - Run ESLint
+- `pnpm run deploy` - Deploy to GitHub Pages
 
 ### Contributing
 
