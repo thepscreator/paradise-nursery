@@ -30,7 +30,7 @@ Visit the live application: [Paradise Nursery](https://pshah-lab.github.io/parad
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/pshah-lab/paradise-nursery.git
+git clone https://github.com/thepscreator/paradise-nursery.git
 cd paradise-nursery
 ```
 
